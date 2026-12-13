@@ -1,4 +1,4 @@
-# Automatic Number Plate Recognition (OpenCV)
+# PlateVision: Automatic Number Plate Recognition (OpenCV)
 
 A computer vision pipeline that finds a car's license plate in a photo and reads its characters with OCR.
 
